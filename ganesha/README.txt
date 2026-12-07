@@ -192,10 +192,3 @@ Solusi  : Ada variabel yang belum didefinisikan. Periksa kembali
 - Aplikasi ini ditujukan untuk pembelajaran / lingkungan lokal.
 
 
-9. INFORMASI TAMBAHAN
---------------------------------------------------------------
-Nama aplikasi : Ganesha Badminton Center (GBC)
-Teknologi     : PHP, PDO, MySQL, HTML, CSS, JavaScript
-Database      : db_bookingbadminton
-Pembuat       : (isi nama kamu / kelompok)
-Mata kuliah   : (isi nama mata kuliah)
