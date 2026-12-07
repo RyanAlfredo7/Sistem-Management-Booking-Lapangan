@@ -4,7 +4,7 @@ date_default_timezone_set('Asia/Makassar'); // zona waktu Bali (WITA)
 // Sesuaikan user/password jika MySQL kamu berbeda (XAMPP default: root, tanpa password).
 $pdo = new PDO(
   'mysql:host=127.0.0.1;port=3308;dbname=db_bookingbadminton;charset=utf8mb4',
-'root', 'Yan123',
+'root', '',
   [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC]
 );
 
